@@ -1,0 +1,9 @@
+# Prepared only: do not recreate the running trial before its observation finishes.
+# After recreation, re-verify the client's PID/window/title before enabling replies.
+services:
+  desktop:
+    image: attention-wechat-desktop:4.1.13.26-trial-atspi
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: Dockerfile

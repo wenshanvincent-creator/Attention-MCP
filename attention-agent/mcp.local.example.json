@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "attention": {
+      "command": "node",
+      "args": [
+        "C:/Users/wensh/Desktop/projects/Attention/attention-agent/node_modules/tsx/dist/cli.mjs",
+        "C:/Users/wensh/Desktop/projects/Attention/attention-agent/src/mcp-stdio.ts"
+      ]
+    }
+  }
+}

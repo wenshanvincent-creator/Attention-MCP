@@ -1,0 +1,26 @@
+[Unit]
+Description=Attention Douyin read-only group access
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=attention
+Group=attention
+WorkingDirectory=/opt/attention
+Environment=ATTENTION_DATA_DIR=/var/lib/attention
+Environment="NODE_OPTIONS=--dns-result-order=ipv4first --no-network-family-autoselection"
+Environment="ATTENTION_DOUYIN_GROUP=Agent 家属群？哈哈"
+Environment=ATTENTION_DOUYIN_GROUP_ID=7654472481528398385
+ExecStart=/usr/bin/node /opt/attention/node_modules/tsx/dist/cli.mjs /opt/attention/src/douyin-worker.ts
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/attention
+
+[Install]
+WantedBy=multi-user.target

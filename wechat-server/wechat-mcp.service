@@ -1,0 +1,21 @@
+[Unit]
+Description=Attention WeChat restricted MCP
+After=docker.service network-online.target
+Requires=docker.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/wechat-server
+ExecStart=/usr/local/bin/node /opt/wechat-server/mcp-server.mjs
+ExecStartPost=/usr/local/bin/node /opt/wechat-server/wait-mcp-ready.mjs
+Restart=on-failure
+RestartSec=5
+MemoryMax=160M
+CPUQuota=15%
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/wechat-server/mcp-state /opt/wechat-server/profile/attention-filehelper
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

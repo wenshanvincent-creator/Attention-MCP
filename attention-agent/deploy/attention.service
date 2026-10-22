@@ -1,0 +1,25 @@
+[Unit]
+Description=Attention local administration panel
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=attention
+Group=attention
+WorkingDirectory=/opt/attention
+Environment=ATTENTION_DATA_DIR=/var/lib/attention
+Environment=ATTENTION_IMAP_FAMILY=4
+LoadCredentialEncrypted=attention-secrets.json:/etc/credstore.encrypted/attention-secrets.json
+ExecStart=/usr/bin/node /opt/attention/node_modules/tsx/dist/cli.mjs /opt/attention/src/server.ts
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/attention
+
+[Install]
+WantedBy=multi-user.target

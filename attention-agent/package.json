@@ -1,0 +1,44 @@
+{
+  "name": "attention-agent",
+  "version": "0.0.0",
+  "type": "module",
+  "imports": {
+    "#*": "./agent/*",
+    "#evals/*": "./evals/*"
+  },
+  "scripts": {
+    "build": "eve build",
+    "deploy": "eve deploy",
+    "dev": "tsx src/server.ts",
+    "agent:dev": "eve dev",
+    "eval": "eve eval",
+    "start": "tsx src/server.ts",
+    "mcp:stdio": "tsx src/mcp-stdio.ts",
+    "typecheck": "tsc",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.1.1",
+    "@modelcontextprotocol/server": "^2.3.1",
+    "ai": "^7.0.137",
+    "douyin-im": "1.1.0",
+    "eve": "^0.78.0",
+    "google-auth-library": "11.3.0",
+    "imapflow": "2.4.0",
+    "mailparser": "3.9.38",
+    "mammoth": "1.13.0",
+    "pdfjs-dist": "6.4.299",
+    "zod": "4.5.4"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.3.1",
+    "@types/mailparser": "^3.4.6",
+    "@types/node": "24.x",
+    "just-bash": "^3.6.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

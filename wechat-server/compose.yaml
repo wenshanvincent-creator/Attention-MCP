@@ -1,0 +1,34 @@
+name: attention-wechat-server
+services:
+  desktop:
+    image: ghcr.io/nickrunning/wechat-selkies@sha256:aefb35f900b3c821ae38830e88053d19a860e5be6960e25e2999de28d8e35d15
+    platform: linux/amd64
+    hostname: attention-wechat
+    ports:
+      - "127.0.0.1:3310:3000"
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: Asia/Shanghai
+      LC_ALL: zh_CN.UTF-8
+      TITLE: Attention WeChat
+      CUSTOM_USER: attention
+      PASSWORD: ${WECHAT_DESKTOP_PASSWORD:?Set a private desktop password}
+      AUTO_START_WECHAT: "true"
+      AUTO_START_QQ: "false"
+      ENABLE_WECHAT_NIGHTLY_RESTART: "false"
+      ENABLE_WECHAT_AUTO_LOGIN: "false"
+      SELKIES_MANUAL_WIDTH: "1280"
+      SELKIES_MANUAL_HEIGHT: "800"
+    volumes:
+      - ./profile:/config
+    mem_limit: 1200m
+    memswap_limit: 1600m
+    cpus: 0.70
+    shm_size: 256m
+    restart: "no"
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "2"

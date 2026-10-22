@@ -1,0 +1,26 @@
+[Unit]
+Description=Attention private MCP tunnel
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=attention
+Group=attention
+WorkingDirectory=/opt/attention
+Environment=ATTENTION_DATA_DIR=/var/lib/attention
+Environment=ATTENTION_IMAP_FAMILY=4
+LoadCredentialEncrypted=attention-secrets.json:/etc/credstore.encrypted/attention-secrets.json
+LoadCredentialEncrypted=control-plane-api-key:/etc/credstore.encrypted/attention-tunnel-key
+ExecStart=/bin/bash /opt/attention/deploy/run-tunnel.sh
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/attention
+
+[Install]
+WantedBy=multi-user.target

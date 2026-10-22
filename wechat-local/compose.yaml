@@ -1,0 +1,74 @@
+name: attention-wechat-local
+services:
+  desktop:
+    image: attention-wechat-desktop:4.1.13.26-trial-atspi
+    pull_policy: never
+    platform: linux/amd64
+    hostname: attention-wechat
+    ports:
+      - "127.0.0.1:13310:3000"
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: Asia/Shanghai
+      LC_ALL: zh_CN.UTF-8
+      TITLE: Attention WeChat Local
+      CUSTOM_USER: attention
+      PASSWORD: ${WECHAT_DESKTOP_PASSWORD:?Private local desktop password required}
+      AUTO_START_WECHAT: "true"
+      AUTO_START_QQ: "false"
+      ENABLE_WECHAT_NIGHTLY_RESTART: "false"
+      ENABLE_WECHAT_AUTO_LOGIN: "false"
+      SELKIES_MANUAL_WIDTH: "1280"
+      SELKIES_MANUAL_HEIGHT: "800"
+    volumes:
+      - x11:/tmp/.X11-unix
+      - type: volume
+        source: data
+        target: /config
+        volume:
+          subpath: profile
+    mem_limit: 1200m
+    memswap_limit: 1600m
+    cpus: 0.70
+    shm_size: 256m
+    restart: "no"
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "2"
+  native:
+    profiles: [native]
+    image: attention-wechat-desktop:4.1.13.26-trial-atspi
+    pull_policy: never
+    pid: service:desktop
+    depends_on: [desktop]
+    network_mode: none
+    user: "0:0"
+    entrypoint: [/lsiopy/bin/python3]
+    command: [/native/native-preflight.py]
+    read_only: true
+    cap_drop: [ALL]
+    cap_add: [SYS_PTRACE, DAC_READ_SEARCH]
+    volumes:
+      - ./native-runtime:/native:ro
+      - type: volume
+        source: data
+        target: /opt/wechat-server
+        read_only: true
+      - type: volume
+        source: data
+        target: /opt/wechat-server/mcp-state
+        volume:
+          subpath: mcp-state
+    mem_limit: 512m
+    memswap_limit: 768m
+    cpus: 0.50
+    restart: "no"
+volumes:
+  data:
+    name: attention-wechat-local-data
+    external: true
+  x11:
+    name: attention-wechat-local-x11

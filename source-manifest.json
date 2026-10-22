@@ -1,0 +1,1346 @@
+{
+  "snapshot_date": "2026-10-22",
+  "source_only": true,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 291,
+      "sha256": "fb71142d1ad6bddc652a03997ba0403606737b2deef1ded7f8cbae283c841d2a"
+    },
+    {
+      "path": "attention-agent/agent/agent.ts",
+      "bytes": 124,
+      "sha256": "880714b5116492016c0c208120ba2940f6973e98fa76bfb19be76296863b79a4"
+    },
+    {
+      "path": "attention-agent/agent/channels/eve.ts",
+      "bytes": 564,
+      "sha256": "98e93493bcc8823361ac7420a8936a38c289ddc1eb0a5574217db45969406a2a"
+    },
+    {
+      "path": "attention-agent/agent/tools/check_mail.ts",
+      "bytes": 935,
+      "sha256": "875b6ce37dcd15b77970f35d39beb281a80948949d7cd5cf92448f5c7316c11a"
+    },
+    {
+      "path": "attention-agent/Connect Dot.cmd",
+      "bytes": 95,
+      "sha256": "fe88a63cda22ed6e9d4e0a49f1a78d1d2c4e7015d6da230d2dd69c07e2f9beef"
+    },
+    {
+      "path": "attention-agent/connect-dot.ps1",
+      "bytes": 4119,
+      "sha256": "54ac94f2049f898ef452b298ef25ee605a59c52114488c3acef883511ead43ef"
+    },
+    {
+      "path": "attention-agent/deploy/attention-douyin.service",
+      "bytes": 756,
+      "sha256": "ec62da21b7f23cc75c8dbdafb7384f51301458aebca6d5a279628d474be1dcf4"
+    },
+    {
+      "path": "attention-agent/deploy/attention-tunnel.service",
+      "bytes": 709,
+      "sha256": "e8c19d30aa59859d8b7925f9385146cd106e4c707f09bb97fd1f15090bf3aa73"
+    },
+    {
+      "path": "attention-agent/deploy/attention.service",
+      "bytes": 667,
+      "sha256": "65e33f0e64f798bf36c76058869657db6af0d069ec4d682a6c0aeeefc301b243"
+    },
+    {
+      "path": "attention-agent/deploy/bootstrap.sh",
+      "bytes": 1774,
+      "sha256": "db3cd1bef5a6a7ece6b503fad624832164e60bdd491c53a3b401b05e25fcf41c"
+    },
+    {
+      "path": "attention-agent/deploy/README.md",
+      "bytes": 3451,
+      "sha256": "91ed456ed633178b4e8da73ae144e2e7dd82d0e5698725781c7ff959a61ffe2a"
+    },
+    {
+      "path": "attention-agent/deploy/repair-mail-bodies.ts",
+      "bytes": 4067,
+      "sha256": "0dc2d005bde29c49c638a5c7f659dd75c781b456ce275a9493c439f1da63794c"
+    },
+    {
+      "path": "attention-agent/deploy/run-tunnel.sh",
+      "bytes": 215,
+      "sha256": "8cd37f1f967e5c42cbf0953a54b28079567018560dcb5783ed2d4dfef9f78a88"
+    },
+    {
+      "path": "attention-agent/DOT-MCP.md",
+      "bytes": 6826,
+      "sha256": "db41d43714632a2ef32f0bc625039b8828e61645f1d7664a33efc4d3b4f54199"
+    },
+    {
+      "path": "attention-agent/mcp.local.example.json",
+      "bytes": 284,
+      "sha256": "bff389d7ff3928c2fe9a52501f681469b045e221cfd341942bd13239fb0714a4"
+    },
+    {
+      "path": "attention-agent/package-lock.json",
+      "bytes": 146055,
+      "sha256": "32311121efc961719f4ee3d639122bd860741e2ea0faa4d8b837432ac809e2ee"
+    },
+    {
+      "path": "attention-agent/package.json",
+      "bytes": 1041,
+      "sha256": "22e3ebe653394e4893c128dde4a7f837d561289de9426acbe0858ecb3ac41191"
+    },
+    {
+      "path": "attention-agent/README.md",
+      "bytes": 7828,
+      "sha256": "a740b4e9eb00bbcf420dd3553f84376e7d53f69980d8a3da53b3d6b20f641c01"
+    },
+    {
+      "path": "attention-agent/src/attachment-content.ts",
+      "bytes": 3704,
+      "sha256": "5f87fcc8c23595f181298d403a6ee9efeda7c2760255db4d6aaf44f777ad8ce7"
+    },
+    {
+      "path": "attention-agent/src/attachment-extract-worker.mjs",
+      "bytes": 643,
+      "sha256": "9f44db34d19115d1bca76f9bc613b0b3f82aadd4c89dae127dd45decb87bc161"
+    },
+    {
+      "path": "attention-agent/src/attachment-extraction.ts",
+      "bytes": 2064,
+      "sha256": "07a1228b12d3405595ba008a84850dbb8ecc91d32b70d8e68b91dd1dc128bf4b"
+    },
+    {
+      "path": "attention-agent/src/attention-service.ts",
+      "bytes": 10927,
+      "sha256": "002e436d52d30a6a30f109d3eaf70fd8fbf824e93d065aa9fbc97661681454a2"
+    },
+    {
+      "path": "attention-agent/src/classifier.ts",
+      "bytes": 3043,
+      "sha256": "43d2abb307b3d8daed1a7bf071422e4cc6cce631bc5e99fc611158084bea985a"
+    },
+    {
+      "path": "attention-agent/src/collector.ts",
+      "bytes": 1808,
+      "sha256": "0471d40380533c129660aa8d03d019901d2f913d0a23120ad1a0c0545b534fa9"
+    },
+    {
+      "path": "attention-agent/src/demo.ts",
+      "bytes": 3480,
+      "sha256": "a7f7a90cf31cfb40a97031636ea7e20b239727b126669245e7b7f21331c2f14e"
+    },
+    {
+      "path": "attention-agent/src/domain.ts",
+      "bytes": 4960,
+      "sha256": "c32b0b9a7f75330eec9e8b343312c89f611a31c79e58db1bd34b5c4ee13909ee"
+    },
+    {
+      "path": "attention-agent/src/douyin-client.ts",
+      "bytes": 1374,
+      "sha256": "fae28c11da3c90597539046fd2e80f708ec6777bb2c291b590ac35d0b26a58f8"
+    },
+    {
+      "path": "attention-agent/src/douyin-groups.ts",
+      "bytes": 605,
+      "sha256": "eae17a61b9a267f137587332434decf4a7f67b913285ae09f5017e1f428464f6"
+    },
+    {
+      "path": "attention-agent/src/douyin-worker.ts",
+      "bytes": 11735,
+      "sha256": "a8ca9cf66968cd069eb0d26534644805bec8ed21726df667ada73daae6b6e5da"
+    },
+    {
+      "path": "attention-agent/src/engine.ts",
+      "bytes": 9512,
+      "sha256": "76e75b9d6c9530f08ea0408232ff0113ad47f0c85eb670232a2f79c95f1b270c"
+    },
+    {
+      "path": "attention-agent/src/mail-attachments.ts",
+      "bytes": 7167,
+      "sha256": "ac6c621b58a2429c1a881211d81498540a0229af034760fc9491109edfd42ebe"
+    },
+    {
+      "path": "attention-agent/src/mail.ts",
+      "bytes": 10178,
+      "sha256": "93b111fee34a3dcd91ed822073bf6dec04d8859331cf8344924b1ec3d8048a9c"
+    },
+    {
+      "path": "attention-agent/src/mcp-stdio.ts",
+      "bytes": 570,
+      "sha256": "f57fe64c5b77b70250be02e0c74bd144a6df70b7d80d788782407527a9c38044"
+    },
+    {
+      "path": "attention-agent/src/mcp.ts",
+      "bytes": 11797,
+      "sha256": "8456fe7e951cdfbccc90fb44762db2ebe21e69eb523fb55cb69cbee8a857815d"
+    },
+    {
+      "path": "attention-agent/src/secrets.ts",
+      "bytes": 4324,
+      "sha256": "2509f349919441d5e3dfd74f06d2d84b52d656fdf8aea1ec829921c46bd665c3"
+    },
+    {
+      "path": "attention-agent/src/server.ts",
+      "bytes": 12929,
+      "sha256": "a90d74b5703f952b7b6f1b1e415ff12ce3b4679352660c1b9441f3ed718247f2"
+    },
+    {
+      "path": "attention-agent/src/store.ts",
+      "bytes": 5256,
+      "sha256": "1a9f2dcceeb8a4dbbc06a963402ae9dcfe4c540151a769f722f3bb650646c2c9"
+    },
+    {
+      "path": "attention-agent/src/todoist.ts",
+      "bytes": 2656,
+      "sha256": "a5277eb84a826c49aae80bd651dcc4ea4748d23b1126d72faaa626ac2df28359"
+    },
+    {
+      "path": "attention-agent/start-attention.ps1",
+      "bytes": 1898,
+      "sha256": "7bfccacd5e380e73d5472103133e815e7a49efd948c40d515f4916124bf3b113"
+    },
+    {
+      "path": "attention-agent/tests/douyin-groups.test.ts",
+      "bytes": 753,
+      "sha256": "eeee8af159b3fbbdcc079301782a2c81de864ba07d6d5c98a8bc1448882b4c5b"
+    },
+    {
+      "path": "attention-agent/tests/engine.test.ts",
+      "bytes": 8883,
+      "sha256": "50839afb8365aabc98f07ab6827b060a57a5fc15ac0b3adb5d02e434d48eeeb8"
+    },
+    {
+      "path": "attention-agent/tests/mail-attachments.test.ts",
+      "bytes": 3760,
+      "sha256": "aad7abe48859e79630a4a9ba0f235b2a1ec21dcc454a0f60591ac705fa651df5"
+    },
+    {
+      "path": "attention-agent/tests/mail-body.test.ts",
+      "bytes": 2440,
+      "sha256": "70cb586dbcb2de862b5424a6579b2588933a8084cc11fd9971cd6b882f6e71c9"
+    },
+    {
+      "path": "attention-agent/tests/mcp.test.ts",
+      "bytes": 8538,
+      "sha256": "8e9b920fdb0e27b664ea3b294e792078d83348356f000f35b4546db0bf8a32fd"
+    },
+    {
+      "path": "attention-agent/tests/service-secrets.test.ts",
+      "bytes": 1052,
+      "sha256": "4823baa2fb9f9c7befdf8170e7396db2c3f81ed552972c975aeac1d8ce0ab15d"
+    },
+    {
+      "path": "attention-agent/tsconfig.json",
+      "bytes": 319,
+      "sha256": "813cf435889c0d634727fa69c52f252db04fbe695854078feba4bdb12e80802a"
+    },
+    {
+      "path": "attention-agent/web/app.js",
+      "bytes": 20512,
+      "sha256": "7800cdbab32ac061b3a497bd3d56c1f30c1d52bfc63699ca1aa397c06f1dd1f6"
+    },
+    {
+      "path": "attention-agent/web/index.html",
+      "bytes": 1942,
+      "sha256": "13dbc66f79ecb94662f18bd3b7556f7dc8d9dd97cdf707aec719d236ad6cfda8"
+    },
+    {
+      "path": "attention-agent/web/style.css",
+      "bytes": 7923,
+      "sha256": "9cba3abc55ee1525f7e92349d973f2c88866685b8174f843478ec0359c269473"
+    },
+    {
+      "path": "attention-agent/启动 Attention.cmd",
+      "bytes": 129,
+      "sha256": "9ed5a9ed53873fd3a64f53189d81a2e1f07ae0dee8e7d133e191046d2434d260"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2796,
+      "sha256": "3dfd1b43468a6b16f6dac5d3861471d45e3f4e2bdb311f91a8225ee1c99e4341"
+    },
+    {
+      "path": "wechat-hook-mcp/README.md",
+      "bytes": 1517,
+      "sha256": "f30aa1b3b6436625e5e77c9d24c74de4d19a89ad9825e3abd2dba72c7b4ce522"
+    },
+    {
+      "path": "wechat-hook-mcp/server.mjs",
+      "bytes": 7414,
+      "sha256": "efaebb9abc9e1969d063f2e553ca78bb30aa25249ab6cfe69ae74eecbe1f23e5"
+    },
+    {
+      "path": "wechat-local/bootstrap-filehelper.py",
+      "bytes": 2369,
+      "sha256": "43b1056aa2a7d4c1f257a84db781e26ea10d5f4d0760fde05c9c35dfa739b6a4"
+    },
+    {
+      "path": "wechat-local/capture-login.py",
+      "bytes": 506,
+      "sha256": "73cc53421ecede5e6db32b4f4431316bce92a8045973e20161271ac2e10acf2f"
+    },
+    {
+      "path": "wechat-local/check-contacts.mjs",
+      "bytes": 1827,
+      "sha256": "f39a1032fb0330a1815f65af6259c221f5f3c67a9586a0d6b2a8fc8a1728927c"
+    },
+    {
+      "path": "wechat-local/check-copy-receipt.py",
+      "bytes": 867,
+      "sha256": "e83f26439f2f6f87272ad76f4872398feca96536501d00cb726edf3edd1a33bf"
+    },
+    {
+      "path": "wechat-local/check-local-delivery.mjs",
+      "bytes": 619,
+      "sha256": "202be9e42fd177b014ea8f75f704eefbfa478483b3e264a9eebe3e065de8748b"
+    },
+    {
+      "path": "wechat-local/check-local-mcp.mjs",
+      "bytes": 5049,
+      "sha256": "ac9397889d9e923133a7d9916f8917f6b0f1849a86954bd50c0636a9cc5de0ad"
+    },
+    {
+      "path": "wechat-local/check-local-send-receipt.mjs",
+      "bytes": 742,
+      "sha256": "783e11dc9f6597d55b03f9cadb83662cb345366c25f7ba7da538058c9da6521f"
+    },
+    {
+      "path": "wechat-local/compose.mcp.yaml",
+      "bytes": 1427,
+      "sha256": "465bea85c9b34ac6af6a3bbd01b1c84def81feb84db925babafe801094a63cab"
+    },
+    {
+      "path": "wechat-local/compose.yaml",
+      "bytes": 1888,
+      "sha256": "9e18f71538884d386af6bb8c2493d54cd1468ebd1d198f8ce6941312eabf0fcc"
+    },
+    {
+      "path": "wechat-local/connect-local-dot.ps1",
+      "bytes": 2252,
+      "sha256": "cccbcaf4321bafdb5822c93266c937faddae049c71ac53ec182e97ecba4799af"
+    },
+    {
+      "path": "wechat-local/CONTACTS.md",
+      "bytes": 2167,
+      "sha256": "04d1f3db44bfcf2f98344fbb4b6253d0ce0cb85c672c15c1f6152b379df09f65"
+    },
+    {
+      "path": "wechat-local/desktop-runtime/conversation-driver.py",
+      "bytes": 10554,
+      "sha256": "314d2a172c2f6d22bdacda7e15c6e90a3c5571f752c8eb21a2c1cbc072e35b9a"
+    },
+    {
+      "path": "wechat-local/desktop-runtime/filehelper-runtime.py",
+      "bytes": 12771,
+      "sha256": "2bd419295239956067e5bbd4fa7ff5ab34ef3d65b697deb902213495f3841e5c"
+    },
+    {
+      "path": "wechat-local/diagnose-copy-menu.py",
+      "bytes": 1528,
+      "sha256": "8e7b47d2175a6785a8fdc12bd3d8d79ca765c415087e74584ad5fd72ac7d3e5f"
+    },
+    {
+      "path": "wechat-local/enroll-xia.py",
+      "bytes": 1779,
+      "sha256": "4369a3c1461a7be847600c1b9eb3e92f57c42b91551fc6b0a9c4e4aaf694cbc1"
+    },
+    {
+      "path": "wechat-local/initialize-local-state.mjs",
+      "bytes": 3014,
+      "sha256": "3d3e3a74e2250390fd44cb24418d9fbeb9e8048c7a1a51fcac671cb62d428554"
+    },
+    {
+      "path": "wechat-local/inspect-xia-card.py",
+      "bytes": 1440,
+      "sha256": "f74c448e8532cfa4984f2ee96a6524da199e7b717ec3b69e14cd588295a7f1fd"
+    },
+    {
+      "path": "wechat-local/inspect-xia-profile.py",
+      "bytes": 541,
+      "sha256": "5a089842f871a3949461eaa9d7916713d0d35d46b4350ee908f02b47db160359"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/check-contacts.mjs",
+      "bytes": 1827,
+      "sha256": "f39a1032fb0330a1815f65af6259c221f5f3c67a9586a0d6b2a8fc8a1728927c"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/check-copy-receipt.py",
+      "bytes": 867,
+      "sha256": "e83f26439f2f6f87272ad76f4872398feca96536501d00cb726edf3edd1a33bf"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/check-local-delivery.mjs",
+      "bytes": 619,
+      "sha256": "202be9e42fd177b014ea8f75f704eefbfa478483b3e264a9eebe3e065de8748b"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/check-local-mcp.mjs",
+      "bytes": 5049,
+      "sha256": "ac9397889d9e923133a7d9916f8917f6b0f1849a86954bd50c0636a9cc5de0ad"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/check-local-send-receipt.mjs",
+      "bytes": 742,
+      "sha256": "783e11dc9f6597d55b03f9cadb83662cb345366c25f7ba7da538058c9da6521f"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/conversation-tools.mjs",
+      "bytes": 6683,
+      "sha256": "5f9eb769c9f0703cee820d481ce5b3d6ea12fa1fdf685bdc9a9559efbd40738c"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/enroll-xia.py",
+      "bytes": 1779,
+      "sha256": "4369a3c1461a7be847600c1b9eb3e92f57c42b91551fc6b0a9c4e4aaf694cbc1"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/health-desktop.py",
+      "bytes": 1939,
+      "sha256": "8995fa9dd4e6987b8beebe36f868dfbd77d6e16ea604d3a6dcb9434b785fc856"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/inspect-xia-card.py",
+      "bytes": 1440,
+      "sha256": "f74c448e8532cfa4984f2ee96a6524da199e7b717ec3b69e14cd588295a7f1fd"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/inspect-xia-profile.py",
+      "bytes": 541,
+      "sha256": "5a089842f871a3949461eaa9d7916713d0d35d46b4350ee908f02b47db160359"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/mcp-server.mjs",
+      "bytes": 12646,
+      "sha256": "fe356c0fd798cd63c19631e92f20d4c4fdb1afe723d226dfa240c7ff76cd5bef"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/message-queue.mjs",
+      "bytes": 4789,
+      "sha256": "dc99bb92d74f62d95794a14e366fe4193bafb51c7412e5549ded79634e198bfb"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/native-account-health.py",
+      "bytes": 1047,
+      "sha256": "415f8cb4ec49aac96b6202245e9659a503358194109ff2f8e40cbe2fd3316895"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/native-data/consumer_state.py",
+      "bytes": 6745,
+      "sha256": "4bb7669e35b8e808d37c0d7dd16e33bf2d371ddf9de2834e18d71ccbead8325d"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/native-data/migration-native-acceptance.py",
+      "bytes": 3629,
+      "sha256": "7e2905b93778562d467bc32ffcf78a37c60cb9fa3edb0d7ceb1dcf7bec6fa6e7"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/native-data/native-preflight.py",
+      "bytes": 932,
+      "sha256": "c6a8a8a6579202e9220988843e1bdfbe614c0f46e640f0394602925ae15c6d5e"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/native-data/native_cli.py",
+      "bytes": 2227,
+      "sha256": "9d8a7a4ccfd6a703ba6e0c0577844adc1c6cc0e6e09402f23ce287550593cf0a"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/native-data/native_contacts.py",
+      "bytes": 2843,
+      "sha256": "6237fdae900a7c54b9a0186e3f9c8aac33a9044cacb21925660091be6042d455"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/native-data/native_keys.py",
+      "bytes": 9138,
+      "sha256": "24e2b22e0eeb5f7e7862fd134e4076f38482f5b439323d7ca75decb4c6fb7be3"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/native-data/native_reader.py",
+      "bytes": 20057,
+      "sha256": "809af4ca7f4b3286d2b49d6f8a3c14d085c6a806c0d1ce29cc110d8181937e73"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/native-data/native_text.py",
+      "bytes": 1750,
+      "sha256": "6f569d8e1cc63d37402ecde3ac5e20a32de72f74dfe77bac600fbbe67992fd9a"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/native-data/runtime-preflight.mjs",
+      "bytes": 412,
+      "sha256": "48904d9e173c1c544f1a4459da78bdc8f0ac4ea5f5d9503d5f63e0235e95782d"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/native-data/wal_snapshot.py",
+      "bytes": 10016,
+      "sha256": "2c12caeeff1b3869e0dabe3798eb9ce6aa50f34f7e08df055ee955305b468fbb"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/native-tools.mjs",
+      "bytes": 4870,
+      "sha256": "039699f89cc4ab299d67937a619e2ce59e85ea765b1adede4ab7be3c5eebba09"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/prepare-xia-enrollment.py",
+      "bytes": 1866,
+      "sha256": "201609a80a38cb769ea5bb5b56a86cb34e4636a08180923863c3909769aedf36"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/probe-contact.py",
+      "bytes": 850,
+      "sha256": "b193f349d0fd4f39fc5e0b84427b452fc23f6e78b1a7c79b5a8876903c6d4612"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/schedule-local-b.mjs",
+      "bytes": 1037,
+      "sha256": "e86b0ab00db1344a589cd4b51b31cf591cc8a88c2a7176a62a04b2ebbac63635"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/search-xia.py",
+      "bytes": 732,
+      "sha256": "88c2e1d7f4a463bcc1cb1c4c73795a09bc3b6517f30dcef4d2b3950dfccc65be"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/test-local-delivery.mjs",
+      "bytes": 1533,
+      "sha256": "699e97c519ab10d453dc251bf84a18982305c6a4acaf108258e1a23f54248165"
+    },
+    {
+      "path": "wechat-local/mcp-runtime/watch-local-receive.mjs",
+      "bytes": 2281,
+      "sha256": "7473326e8673cfa5047cf95ca5943ba5da42016cdef529f081534da437e50ce0"
+    },
+    {
+      "path": "wechat-local/native-account-health.py",
+      "bytes": 1047,
+      "sha256": "415f8cb4ec49aac96b6202245e9659a503358194109ff2f8e40cbe2fd3316895"
+    },
+    {
+      "path": "wechat-local/native-contacts.py",
+      "bytes": 2843,
+      "sha256": "6237fdae900a7c54b9a0186e3f9c8aac33a9044cacb21925660091be6042d455"
+    },
+    {
+      "path": "wechat-local/native-preflight.py",
+      "bytes": 932,
+      "sha256": "c6a8a8a6579202e9220988843e1bdfbe614c0f46e640f0394602925ae15c6d5e"
+    },
+    {
+      "path": "wechat-local/native-runtime/consumer_state.py",
+      "bytes": 6745,
+      "sha256": "4bb7669e35b8e808d37c0d7dd16e33bf2d371ddf9de2834e18d71ccbead8325d"
+    },
+    {
+      "path": "wechat-local/native-runtime/migration-native-acceptance.py",
+      "bytes": 3629,
+      "sha256": "7e2905b93778562d467bc32ffcf78a37c60cb9fa3edb0d7ceb1dcf7bec6fa6e7"
+    },
+    {
+      "path": "wechat-local/native-runtime/native-preflight.py",
+      "bytes": 932,
+      "sha256": "c6a8a8a6579202e9220988843e1bdfbe614c0f46e640f0394602925ae15c6d5e"
+    },
+    {
+      "path": "wechat-local/native-runtime/native_cli.py",
+      "bytes": 2227,
+      "sha256": "9d8a7a4ccfd6a703ba6e0c0577844adc1c6cc0e6e09402f23ce287550593cf0a"
+    },
+    {
+      "path": "wechat-local/native-runtime/native_contacts.py",
+      "bytes": 2843,
+      "sha256": "6237fdae900a7c54b9a0186e3f9c8aac33a9044cacb21925660091be6042d455"
+    },
+    {
+      "path": "wechat-local/native-runtime/native_keys.py",
+      "bytes": 9138,
+      "sha256": "24e2b22e0eeb5f7e7862fd134e4076f38482f5b439323d7ca75decb4c6fb7be3"
+    },
+    {
+      "path": "wechat-local/native-runtime/native_reader.py",
+      "bytes": 20057,
+      "sha256": "809af4ca7f4b3286d2b49d6f8a3c14d085c6a806c0d1ce29cc110d8181937e73"
+    },
+    {
+      "path": "wechat-local/native-runtime/native_text.py",
+      "bytes": 1750,
+      "sha256": "6f569d8e1cc63d37402ecde3ac5e20a32de72f74dfe77bac600fbbe67992fd9a"
+    },
+    {
+      "path": "wechat-local/native-runtime/runtime-preflight.mjs",
+      "bytes": 412,
+      "sha256": "48904d9e173c1c544f1a4459da78bdc8f0ac4ea5f5d9503d5f63e0235e95782d"
+    },
+    {
+      "path": "wechat-local/native-runtime/wal_snapshot.py",
+      "bytes": 10016,
+      "sha256": "2c12caeeff1b3869e0dabe3798eb9ce6aa50f34f7e08df055ee955305b468fbb"
+    },
+    {
+      "path": "wechat-local/observe-resources.ps1",
+      "bytes": 2427,
+      "sha256": "7812d254869660f97156aa8012b3f233fee2b351556be951b07a15fa51791c53"
+    },
+    {
+      "path": "wechat-local/prepare-desktop-env.py",
+      "bytes": 821,
+      "sha256": "045628d2815050c07513b217201a18ef1efdbbda2a9d14d7367d4c1978efd1b1"
+    },
+    {
+      "path": "wechat-local/prepare-desktop-runtime.py",
+      "bytes": 1999,
+      "sha256": "3dd15616e7f2b90d92dbb55f252c9c285480861cc0ee8afaaf50bbbf542d165e"
+    },
+    {
+      "path": "wechat-local/prepare-mcp.py",
+      "bytes": 6437,
+      "sha256": "adfe516404f48b109e74756a43255d6b14c02ee1ec147e2dac8eddd9020112df"
+    },
+    {
+      "path": "wechat-local/prepare-native.py",
+      "bytes": 6120,
+      "sha256": "d7e992fe41a47811e113cd3c4d6515a33b6fa88b9ea39d5faebbc964f76346eb"
+    },
+    {
+      "path": "wechat-local/prepare-xia-enrollment.py",
+      "bytes": 1866,
+      "sha256": "201609a80a38cb769ea5bb5b56a86cb34e4636a08180923863c3909769aedf36"
+    },
+    {
+      "path": "wechat-local/probe-contact.py",
+      "bytes": 850,
+      "sha256": "b193f349d0fd4f39fc5e0b84427b452fc23f6e78b1a7c79b5a8876903c6d4612"
+    },
+    {
+      "path": "wechat-local/README.md",
+      "bytes": 4376,
+      "sha256": "e9fead650f1362389d8ecbf510cc053a296cf836316c2e3ff36a86a7950330f3"
+    },
+    {
+      "path": "wechat-local/runtime-preflight.mjs",
+      "bytes": 412,
+      "sha256": "48904d9e173c1c544f1a4459da78bdc8f0ac4ea5f5d9503d5f63e0235e95782d"
+    },
+    {
+      "path": "wechat-local/schedule-local-b.mjs",
+      "bytes": 1037,
+      "sha256": "e86b0ab00db1344a589cd4b51b31cf591cc8a88c2a7176a62a04b2ebbac63635"
+    },
+    {
+      "path": "wechat-local/search-xia.py",
+      "bytes": 732,
+      "sha256": "88c2e1d7f4a463bcc1cb1c4c73795a09bc3b6517f30dcef4d2b3950dfccc65be"
+    },
+    {
+      "path": "wechat-local/source/check-desktop.sh",
+      "bytes": 702,
+      "sha256": "5170f893260a8a3136418aea048cbf28932ffde97edd6373711887f38ed653cf"
+    },
+    {
+      "path": "wechat-local/source/check-extension.mjs",
+      "bytes": 2075,
+      "sha256": "bc79c786d519a75d6e8a38c6c55e5c1a064f94b156aec18c2db7eb05b4acb981"
+    },
+    {
+      "path": "wechat-local/source/check-mcp.mjs",
+      "bytes": 2181,
+      "sha256": "ba9976db2552f2d942e37804bc87d350dd57f2d35891c97a1e15e5dcf59834f8"
+    },
+    {
+      "path": "wechat-local/source/compose.persist.yaml",
+      "bytes": 333,
+      "sha256": "c5fb4bdc2041fead970dd5fd175b543677fb1e00396daf4198ece141afb4e817"
+    },
+    {
+      "path": "wechat-local/source/compose.yaml",
+      "bytes": 955,
+      "sha256": "5add280a9d23a894ddfbf25c1db9aafac7908c4e426710abd0d0b256d9529540"
+    },
+    {
+      "path": "wechat-local/source/conversation-driver.py",
+      "bytes": 10545,
+      "sha256": "4d1d242277db82c221e385cbcbb8dd3f7b4ceb9bad0830eada4bb97efae8172c"
+    },
+    {
+      "path": "wechat-local/source/conversation-runtime.py",
+      "bytes": 4808,
+      "sha256": "62901b4228ef8af1f142648c077c08b09034b20196ae9c682093320f693b17eb"
+    },
+    {
+      "path": "wechat-local/source/conversation-tools.mjs",
+      "bytes": 6637,
+      "sha256": "6e64f584c4992a69c2a7488019fdc35c7f5075e9c367e9f2ba52d5ae6d6f0c1d"
+    },
+    {
+      "path": "wechat-local/source/Dockerfile",
+      "bytes": 409,
+      "sha256": "9c3f680a9a51cbeea64663e43649307338b79b95064dcb78cab450950e9802f9"
+    },
+    {
+      "path": "wechat-local/source/enable-accessibility.sh",
+      "bytes": 217,
+      "sha256": "f4999b7abe8214147e13d5ecb554dc6f307cfbd148b487157593032c825e10fb"
+    },
+    {
+      "path": "wechat-local/source/filehelper-runtime.py",
+      "bytes": 12470,
+      "sha256": "c6287a4bf0028603713874cd63346ed94a9bf640d06fed1915cd36f8ae5273cd"
+    },
+    {
+      "path": "wechat-local/source/health-desktop.py",
+      "bytes": 1711,
+      "sha256": "2d7c93ddd1025b9c133145d9771dc0381f9d713b67c5f0226c87d67d34a4c392"
+    },
+    {
+      "path": "wechat-local/source/inspect-accessibility.py",
+      "bytes": 1251,
+      "sha256": "c4eb5b97732f74365aab549d257550d18e610991633a939bd12935fa7ab23946"
+    },
+    {
+      "path": "wechat-local/source/inspect-popup.py",
+      "bytes": 1256,
+      "sha256": "378970b4aa90b2173652485e666a9fc47cd3f00d8740643a1e6269f569dc08cb"
+    },
+    {
+      "path": "wechat-local/source/install-mcp.sh",
+      "bytes": 758,
+      "sha256": "112242974cfa38384162225e0a8e5af357eb0994dbf9a818b6646a8f5748b219"
+    },
+    {
+      "path": "wechat-local/source/install-tunnel.sh",
+      "bytes": 977,
+      "sha256": "4e039ac2ba82f3ac746fb39dd2f70d1f9f49d7cd6e50bf2a2fc0daab68ce8012"
+    },
+    {
+      "path": "wechat-local/source/mcp-server.0.2.0.backup.mjs",
+      "bytes": 8760,
+      "sha256": "41e773e4f1d08cd8665eadba3f16bd9f00cc799ab4753fb3d25246d3a50395c7"
+    },
+    {
+      "path": "wechat-local/source/mcp-server.mjs",
+      "bytes": 11818,
+      "sha256": "e57e993eae385528c9981862bd4608601f5a8e6b6c7a7f37b0e16ef21ce03bb3"
+    },
+    {
+      "path": "wechat-local/source/message-queue.mjs",
+      "bytes": 4789,
+      "sha256": "dc99bb92d74f62d95794a14e366fe4193bafb51c7412e5549ded79634e198bfb"
+    },
+    {
+      "path": "wechat-local/source/message-queue.test.mjs",
+      "bytes": 3168,
+      "sha256": "137ee59384be504a427a2522b5e581782b19e7bf8af952190602dcbcb5b4b7da"
+    },
+    {
+      "path": "wechat-local/source/native-data/consumer_state.py",
+      "bytes": 6745,
+      "sha256": "4bb7669e35b8e808d37c0d7dd16e33bf2d371ddf9de2834e18d71ccbead8325d"
+    },
+    {
+      "path": "wechat-local/source/native-data/native_cli.py",
+      "bytes": 2105,
+      "sha256": "e0032005d472c2ad3bdbdd74fa58ec555556b9c7efc4b61ce3b4c5304552dfe7"
+    },
+    {
+      "path": "wechat-local/source/native-data/native_keys.py",
+      "bytes": 8372,
+      "sha256": "9db033d77e943a75fa5484153c210e7b646941547d27149895f304dbf7b6bff1"
+    },
+    {
+      "path": "wechat-local/source/native-data/native_reader.py",
+      "bytes": 20057,
+      "sha256": "809af4ca7f4b3286d2b49d6f8a3c14d085c6a806c0d1ce29cc110d8181937e73"
+    },
+    {
+      "path": "wechat-local/source/native-data/native_text.py",
+      "bytes": 1750,
+      "sha256": "6f569d8e1cc63d37402ecde3ac5e20a32de72f74dfe77bac600fbbe67992fd9a"
+    },
+    {
+      "path": "wechat-local/source/native-data/wal_snapshot.py",
+      "bytes": 10016,
+      "sha256": "2c12caeeff1b3869e0dabe3798eb9ce6aa50f34f7e08df055ee955305b468fbb"
+    },
+    {
+      "path": "wechat-local/source/native-tools.mjs",
+      "bytes": 4246,
+      "sha256": "5ce78418eb943964a53fd76734b2052db4b81bef595e6c63ca4c3f324d2c487a"
+    },
+    {
+      "path": "wechat-local/source/probe-atspi.py",
+      "bytes": 1699,
+      "sha256": "7ed31d219d8db8a64aad46b8d9ddcd7c825e4a509a53e688d629b476550f6fb5"
+    },
+    {
+      "path": "wechat-local/source/profile/attention-filehelper/check-group-directory.py",
+      "bytes": 1259,
+      "sha256": "8dc9e2fc79446b356d44744df4874b50657b0caa17c36ecaec338321fc376fb8"
+    },
+    {
+      "path": "wechat-local/source/profile/attention-filehelper/conversation-driver.py",
+      "bytes": 10545,
+      "sha256": "4d1d242277db82c221e385cbcbb8dd3f7b4ceb9bad0830eada4bb97efae8172c"
+    },
+    {
+      "path": "wechat-local/source/profile/attention-filehelper/group-overlap.py",
+      "bytes": 1556,
+      "sha256": "be00acabce2ec6afe49fa7d4a962b1769dc7bd46cc016641365a679da333da69"
+    },
+    {
+      "path": "wechat-local/source/profile/attention-filehelper/group-reader.py",
+      "bytes": 21034,
+      "sha256": "bfd6d8e824a1331f88c4c0c799c317d97576313f97ab0b9a1120b19d17e24fc7"
+    },
+    {
+      "path": "wechat-local/source/reply-filehelper-once.py",
+      "bytes": 3698,
+      "sha256": "795f181286aa19029e9da0d11871bc8d834391cb7c511b6731725a422e97495d"
+    },
+    {
+      "path": "wechat-local/source/run-authorized-send.mjs",
+      "bytes": 1347,
+      "sha256": "583197ca91a89e20dc3e65b65e05c880017e1a2e5d24f187cb7950ddf099572c"
+    },
+    {
+      "path": "wechat-local/source/run-send-validation.mjs",
+      "bytes": 1509,
+      "sha256": "461ca8d29a4d80a93691b06318878245926afa27ad5f2a9afedf3f74614e5bed"
+    },
+    {
+      "path": "wechat-local/source/run-wechat-tunnel.sh",
+      "bytes": 321,
+      "sha256": "bd4f4cba73615dc4cd8c4547ebcfbdec13edd2e011fa4f42a7183841c526330e"
+    },
+    {
+      "path": "wechat-local/source/search-filehelper.py",
+      "bytes": 1298,
+      "sha256": "675c18dd32530be4907a6be56c91d5fb8a8c8d8d5e2057827e68aff689bdc8f6"
+    },
+    {
+      "path": "wechat-local/source/start-desktop.sh",
+      "bytes": 381,
+      "sha256": "c00bc05749e1641f679bf68ad7c39fbfd71db7e14610bc1c64f61f012b773724"
+    },
+    {
+      "path": "wechat-local/source/verify-desktop-identity.py",
+      "bytes": 1909,
+      "sha256": "d7c0ffab6b4a520a5e68740b6836cde0ceaed0e3cf0596a23de465f7e718d20c"
+    },
+    {
+      "path": "wechat-local/source/wait-mcp-ready.mjs",
+      "bytes": 560,
+      "sha256": "2f7b359b8e11a75ec25773b933a81fced7ebf37d66d614da1aeefaa97f6e260d"
+    },
+    {
+      "path": "wechat-local/source/watch-filehelper.py",
+      "bytes": 4410,
+      "sha256": "d32ab78df977549c5a4a960edb4f561fece9be2ed700587abe470d17136bfdc7"
+    },
+    {
+      "path": "wechat-local/start-local.ps1",
+      "bytes": 3004,
+      "sha256": "3bef1e7db8c03335bb19709155dd3c71f7a3e592f4ec473788b4d253def0694e"
+    },
+    {
+      "path": "wechat-local/test-local-delivery.mjs",
+      "bytes": 1533,
+      "sha256": "699e97c519ab10d453dc251bf84a18982305c6a4acaf108258e1a23f54248165"
+    },
+    {
+      "path": "wechat-local/verify-transfers.py",
+      "bytes": 1173,
+      "sha256": "29923a210769d63b45b3ca3a50059add20447efbad92792e21677161962e06a4"
+    },
+    {
+      "path": "wechat-local/watch-local-receive.mjs",
+      "bytes": 2335,
+      "sha256": "92286f92ac8b38c9eca1659a6f558dae10a08084d80cf1511825f67d11eb2e4e"
+    },
+    {
+      "path": "wechat-local/x11-bridge.py",
+      "bytes": 1863,
+      "sha256": "8adeed51cda6c2e900a2e5afe5bd73a632b0d25199a49d8b171b515b9c78abc0"
+    },
+    {
+      "path": "wechat-server/.dockerignore",
+      "bytes": 37,
+      "sha256": "4dffb4a7c212cd590cee3b50b1efd45b3a98e44dfe30ee4dc0fc117008c4e750"
+    },
+    {
+      "path": "wechat-server/.env.example",
+      "bytes": 102,
+      "sha256": "81887bee2b807aab2b16bece643b35ad10ce11962aa8e7e4f3dfd8b759f3ac80"
+    },
+    {
+      "path": "wechat-server/check-desktop.sh",
+      "bytes": 702,
+      "sha256": "5170f893260a8a3136418aea048cbf28932ffde97edd6373711887f38ed653cf"
+    },
+    {
+      "path": "wechat-server/check-extension.mjs",
+      "bytes": 2075,
+      "sha256": "bc79c786d519a75d6e8a38c6c55e5c1a064f94b156aec18c2db7eb05b4acb981"
+    },
+    {
+      "path": "wechat-server/check-group-directory.py",
+      "bytes": 1259,
+      "sha256": "8dc9e2fc79446b356d44744df4874b50657b0caa17c36ecaec338321fc376fb8"
+    },
+    {
+      "path": "wechat-server/check-mcp.mjs",
+      "bytes": 2181,
+      "sha256": "ba9976db2552f2d942e37804bc87d350dd57f2d35891c97a1e15e5dcf59834f8"
+    },
+    {
+      "path": "wechat-server/check-native-mcp.mjs",
+      "bytes": 3831,
+      "sha256": "987593d1a9aaa973259376d4d15339576e72d4152b8635f870f74786e3fba09e"
+    },
+    {
+      "path": "wechat-server/check-native-release.mjs",
+      "bytes": 5108,
+      "sha256": "7cdd5ce5de21b8070ca128c6e2f65a09eca8baafe3e2304bb7c60bb265114849"
+    },
+    {
+      "path": "wechat-server/compose.persist.yaml",
+      "bytes": 333,
+      "sha256": "c5fb4bdc2041fead970dd5fd175b543677fb1e00396daf4198ece141afb4e817"
+    },
+    {
+      "path": "wechat-server/compose.yaml",
+      "bytes": 955,
+      "sha256": "5add280a9d23a894ddfbf25c1db9aafac7908c4e426710abd0d0b256d9529540"
+    },
+    {
+      "path": "wechat-server/conversation-driver.py",
+      "bytes": 10545,
+      "sha256": "4d1d242277db82c221e385cbcbb8dd3f7b4ceb9bad0830eada4bb97efae8172c"
+    },
+    {
+      "path": "wechat-server/conversation-runtime.py",
+      "bytes": 4808,
+      "sha256": "62901b4228ef8af1f142648c077c08b09034b20196ae9c682093320f693b17eb"
+    },
+    {
+      "path": "wechat-server/conversation-tools.mjs",
+      "bytes": 6615,
+      "sha256": "54b9600d82c319837479200731fa61a5efb737cb8814e53e284ad417796d15c1"
+    },
+    {
+      "path": "wechat-server/Dockerfile",
+      "bytes": 409,
+      "sha256": "9c3f680a9a51cbeea64663e43649307338b79b95064dcb78cab450950e9802f9"
+    },
+    {
+      "path": "wechat-server/enable-accessibility.sh",
+      "bytes": 217,
+      "sha256": "f4999b7abe8214147e13d5ecb554dc6f307cfbd148b487157593032c825e10fb"
+    },
+    {
+      "path": "wechat-server/filehelper-runtime.py",
+      "bytes": 12470,
+      "sha256": "c6287a4bf0028603713874cd63346ed94a9bf640d06fed1915cd36f8ae5273cd"
+    },
+    {
+      "path": "wechat-server/group-label-template.json",
+      "bytes": 3157,
+      "sha256": "4030c2ee97c15451bb81cff85e2bd4bbe90774c95ef61c3778af6932293dafed"
+    },
+    {
+      "path": "wechat-server/group-overlap.py",
+      "bytes": 1556,
+      "sha256": "be00acabce2ec6afe49fa7d4a962b1769dc7bd46cc016641365a679da333da69"
+    },
+    {
+      "path": "wechat-server/group-overlap.test.py",
+      "bytes": 1037,
+      "sha256": "2f11df5b2d1d3b09eeebfd03077de0a05dbc46d4088ba939e2c5dddb28aef444"
+    },
+    {
+      "path": "wechat-server/group-reader.py",
+      "bytes": 21034,
+      "sha256": "bfd6d8e824a1331f88c4c0c799c317d97576313f97ab0b9a1120b19d17e24fc7"
+    },
+    {
+      "path": "wechat-server/GROUP-READING.md",
+      "bytes": 2356,
+      "sha256": "a46f4b9ceeab5197ba936daac525910cae45f2ddf72791e1c40cab57d180fe17"
+    },
+    {
+      "path": "wechat-server/group-tools.mjs",
+      "bytes": 3447,
+      "sha256": "dd57275d101697789c2afb8b8092915c51b1fd0f2c6c3ab8a096abcff2dc79e3"
+    },
+    {
+      "path": "wechat-server/health-desktop.py",
+      "bytes": 1711,
+      "sha256": "2d7c93ddd1025b9c133145d9771dc0381f9d713b67c5f0226c87d67d34a4c392"
+    },
+    {
+      "path": "wechat-server/inspect-accessibility.py",
+      "bytes": 1251,
+      "sha256": "c4eb5b97732f74365aab549d257550d18e610991633a939bd12935fa7ab23946"
+    },
+    {
+      "path": "wechat-server/inspect-data-storage.py",
+      "bytes": 1190,
+      "sha256": "f5808a5afc67651f5d86831f5664fa2f348d103eb2e82c069113eac9f5a6fae4"
+    },
+    {
+      "path": "wechat-server/inspect-popup.py",
+      "bytes": 1256,
+      "sha256": "378970b4aa90b2173652485e666a9fc47cd3f00d8740643a1e6269f569dc08cb"
+    },
+    {
+      "path": "wechat-server/install-mcp.sh",
+      "bytes": 758,
+      "sha256": "112242974cfa38384162225e0a8e5af357eb0994dbf9a818b6646a8f5748b219"
+    },
+    {
+      "path": "wechat-server/install-runtime.sh",
+      "bytes": 337,
+      "sha256": "b116b748275465929db6da904dc8b3e56264230c013107936865e8bd60e8cccc"
+    },
+    {
+      "path": "wechat-server/install-tunnel.sh",
+      "bytes": 977,
+      "sha256": "4e039ac2ba82f3ac746fb39dd2f70d1f9f49d7cd6e50bf2a2fc0daab68ce8012"
+    },
+    {
+      "path": "wechat-server/mcp-server.mjs",
+      "bytes": 11818,
+      "sha256": "e57e993eae385528c9981862bd4608601f5a8e6b6c7a7f37b0e16ef21ce03bb3"
+    },
+    {
+      "path": "wechat-server/message-queue.mjs",
+      "bytes": 4789,
+      "sha256": "dc99bb92d74f62d95794a14e366fe4193bafb51c7412e5549ded79634e198bfb"
+    },
+    {
+      "path": "wechat-server/message-queue.test.mjs",
+      "bytes": 3168,
+      "sha256": "137ee59384be504a427a2522b5e581782b19e7bf8af952190602dcbcb5b4b7da"
+    },
+    {
+      "path": "wechat-server/native-tools.mjs",
+      "bytes": 4246,
+      "sha256": "5ce78418eb943964a53fd76734b2052db4b81bef595e6c63ca4c3f324d2c487a"
+    },
+    {
+      "path": "wechat-server/open-desktop.ps1",
+      "bytes": 2525,
+      "sha256": "3fb4e335ce28381864e401d57130297addaaec4bc3e8b508a1f0221cdd673cb2"
+    },
+    {
+      "path": "wechat-server/probe-atspi.py",
+      "bytes": 1699,
+      "sha256": "7ed31d219d8db8a64aad46b8d9ddcd7c825e4a509a53e688d629b476550f6fb5"
+    },
+    {
+      "path": "wechat-server/README.md",
+      "bytes": 8466,
+      "sha256": "a6197cf1a6a955d660b402cf72e6e2e0b5c7fd49a12b29a30842fdba1d39cf74"
+    },
+    {
+      "path": "wechat-server/reply-filehelper-once.py",
+      "bytes": 3698,
+      "sha256": "795f181286aa19029e9da0d11871bc8d834391cb7c511b6731725a422e97495d"
+    },
+    {
+      "path": "wechat-server/run-authorized-send.mjs",
+      "bytes": 1347,
+      "sha256": "583197ca91a89e20dc3e65b65e05c880017e1a2e5d24f187cb7950ddf099572c"
+    },
+    {
+      "path": "wechat-server/run-send-validation.mjs",
+      "bytes": 1509,
+      "sha256": "461ca8d29a4d80a93691b06318878245926afa27ad5f2a9afedf3f74614e5bed"
+    },
+    {
+      "path": "wechat-server/run-wechat-tunnel.sh",
+      "bytes": 321,
+      "sha256": "bd4f4cba73615dc4cd8c4547ebcfbdec13edd2e011fa4f42a7183841c526330e"
+    },
+    {
+      "path": "wechat-server/search-filehelper.py",
+      "bytes": 1298,
+      "sha256": "675c18dd32530be4907a6be56c91d5fb8a8c8d8d5e2057827e68aff689bdc8f6"
+    },
+    {
+      "path": "wechat-server/start-desktop.sh",
+      "bytes": 381,
+      "sha256": "c00bc05749e1641f679bf68ad7c39fbfd71db7e14610bc1c64f61f012b773724"
+    },
+    {
+      "path": "wechat-server/structured-data/check_native_progress.py",
+      "bytes": 3710,
+      "sha256": "7743b9d60098f2d443ed97a9e653e793cde64aefaec0ebc1983810fd6eda0db3"
+    },
+    {
+      "path": "wechat-server/structured-data/check_native_reader.py",
+      "bytes": 4515,
+      "sha256": "db104cf364fc297573d2b418e77a5e946d355030a3b511e530cb822f5258133c"
+    },
+    {
+      "path": "wechat-server/structured-data/check_native_unread.py",
+      "bytes": 2051,
+      "sha256": "aa5798482912a602e501de46a8ce2c107e725fc6511103b57dbbc0267d8d1542"
+    },
+    {
+      "path": "wechat-server/structured-data/check_wcdb_preallocation.py",
+      "bytes": 3999,
+      "sha256": "5449d44386576235195ba30f355f55522bacf2c322c9e5add584558100e89974"
+    },
+    {
+      "path": "wechat-server/structured-data/consumer_state.py",
+      "bytes": 6745,
+      "sha256": "4bb7669e35b8e808d37c0d7dd16e33bf2d371ddf9de2834e18d71ccbead8325d"
+    },
+    {
+      "path": "wechat-server/structured-data/deploy_native_mcp.py",
+      "bytes": 7808,
+      "sha256": "4a2700e88a012c7896680f5cc89c95bbe8aff834269e0a6cb4b1e1cce48352ee"
+    },
+    {
+      "path": "wechat-server/structured-data/inspect_native.py",
+      "bytes": 3050,
+      "sha256": "2f60bf806ef20506b7e7ac1993e8088b5b9ba3779d34cbd41d1e7e4867fe9698"
+    },
+    {
+      "path": "wechat-server/structured-data/key-proof.py",
+      "bytes": 14444,
+      "sha256": "41ff636e20fdd6d6f74f1f9c50278755d0b004c70f41ec0e6f285a1248791aee"
+    },
+    {
+      "path": "wechat-server/structured-data/migration-cgroup-diagnostic.sh",
+      "bytes": 1326,
+      "sha256": "c3829f22a918ebb67d7fa6ef61588cbd1f9b22312285eac0442c724693ae7754"
+    },
+    {
+      "path": "wechat-server/structured-data/migration-light-diagnostic-20261017.py",
+      "bytes": 2046,
+      "sha256": "1a2274bbc1285a8a0980d64f3d84331b7f66bfb14569cb4df6a275227d3ab922"
+    },
+    {
+      "path": "wechat-server/structured-data/migration-native-acceptance.py",
+      "bytes": 1892,
+      "sha256": "69cdb2ed4a094122f502563e2b249a5727a1304837eb3ea994dcd865d5d2334c"
+    },
+    {
+      "path": "wechat-server/structured-data/migration-native-probe-20261017.py",
+      "bytes": 1355,
+      "sha256": "1f4d600c8c5c6c334314b838c6505d0a6611fa260c9bee46805c2ffa38ebddc6"
+    },
+    {
+      "path": "wechat-server/structured-data/native_cli.py",
+      "bytes": 2105,
+      "sha256": "e0032005d472c2ad3bdbdd74fa58ec555556b9c7efc4b61ce3b4c5304552dfe7"
+    },
+    {
+      "path": "wechat-server/structured-data/native_keys.py",
+      "bytes": 8372,
+      "sha256": "9db033d77e943a75fa5484153c210e7b646941547d27149895f304dbf7b6bff1"
+    },
+    {
+      "path": "wechat-server/structured-data/native_reader.py",
+      "bytes": 20057,
+      "sha256": "809af4ca7f4b3286d2b49d6f8a3c14d085c6a806c0d1ce29cc110d8181937e73"
+    },
+    {
+      "path": "wechat-server/structured-data/native_stability.py",
+      "bytes": 4214,
+      "sha256": "4cb8ade25d4a3761c4e61a7509ed26c6559d89312795172938167eb53ad90a66"
+    },
+    {
+      "path": "wechat-server/structured-data/native_text.py",
+      "bytes": 1750,
+      "sha256": "6f569d8e1cc63d37402ecde3ac5e20a32de72f74dfe77bac600fbbe67992fd9a"
+    },
+    {
+      "path": "wechat-server/structured-data/observe_native.py",
+      "bytes": 3257,
+      "sha256": "c5e3beaf345c7e9e3ab30852a960bf4e53dacbe696e2d49baf540f2d0524e308"
+    },
+    {
+      "path": "wechat-server/structured-data/preflight.py",
+      "bytes": 1454,
+      "sha256": "1698e581e4b95adddb9ce3c13e20f311157a139a62ac32f6de359d01c853d910"
+    },
+    {
+      "path": "wechat-server/structured-data/PROJECT.md",
+      "bytes": 4856,
+      "sha256": "59e337c2411c8bbef9f96559952cc29ec1baf91a1469f10e0085616656b66cfb"
+    },
+    {
+      "path": "wechat-server/structured-data/RELEASE-0.4.0.md",
+      "bytes": 3412,
+      "sha256": "3341aab9ac3906bb33e18b20f7a269ac6d34829ccd61b517ea625ae190162908"
+    },
+    {
+      "path": "wechat-server/structured-data/snapshot_diagnostics.py",
+      "bytes": 1799,
+      "sha256": "499656f7a0a0ec8707d69d27614f0335320f50ff77b132821b22c97dc4b416fd"
+    },
+    {
+      "path": "wechat-server/structured-data/test_wal_snapshot.py",
+      "bytes": 7077,
+      "sha256": "f13cd1871fef9fc8cd02ecfd15c2dc8ad1b4e6f0be5e833ecd484bb6a97a511e"
+    },
+    {
+      "path": "wechat-server/structured-data/wal_snapshot.py",
+      "bytes": 10016,
+      "sha256": "2c12caeeff1b3869e0dabe3798eb9ce6aa50f34f7e08df055ee955305b468fbb"
+    },
+    {
+      "path": "wechat-server/tunnel.yaml.example",
+      "bytes": 375,
+      "sha256": "ee6f861f1e653df8541da0e1934a1f890ba0f775cb25c41d99ac308b42ed272d"
+    },
+    {
+      "path": "wechat-server/verify-desktop-identity.py",
+      "bytes": 1909,
+      "sha256": "d7c0ffab6b4a520a5e68740b6836cde0ceaed0e3cf0596a23de465f7e718d20c"
+    },
+    {
+      "path": "wechat-server/wait-mcp-ready.mjs",
+      "bytes": 560,
+      "sha256": "2f7b359b8e11a75ec25773b933a81fced7ebf37d66d614da1aeefaa97f6e260d"
+    },
+    {
+      "path": "wechat-server/watch-filehelper.py",
+      "bytes": 4410,
+      "sha256": "d32ab78df977549c5a4a960edb4f561fece9be2ed700587abe470d17136bfdc7"
+    },
+    {
+      "path": "wechat-server/wechat-mcp.service",
+      "bytes": 562,
+      "sha256": "acf7d14f553c106c23e01cdbdb5a266843dd878d912915817618beb3efa7541b"
+    },
+    {
+      "path": "wechat-server/wechat-tunnel.service",
+      "bytes": 671,
+      "sha256": "b6ae14fd3b450a30f68fdff28eab23be8486d238a18772b6cc0fee69fecdd578"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/disassemble_rvas.py",
+      "bytes": 1579,
+      "sha256": "3b4968490a595e3b445e48bcdea36b3161e182475d685a863e5c47226bddb3cc"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/extract_candidates.py",
+      "bytes": 2288,
+      "sha256": "c2935e7ec604dfa92ab3f37971da62eaedeed7d735bac9960cc27a229149800c"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/filehelper_probe.js",
+      "bytes": 7966,
+      "sha256": "ddb41c975dce431375da59429a620655c3e46010481197451c538959681f91d4"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/find_sync_anchors.py",
+      "bytes": 2566,
+      "sha256": "4852a91f9ecc9bd3d5eb8a62bf77ef549c17dd2079f5178c9d3abc6dfb894f06"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/follow_vtables.py",
+      "bytes": 3175,
+      "sha256": "426aa2cc3bc288f67159badc3b017e9e9a7e8622c0e61592f6298766d06b46b3"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/inspect_crash_metadata.py",
+      "bytes": 5814,
+      "sha256": "e5786ee79bf2821a93f573a9c9b16ae7968145165a0afdcf33f1632461ee2eba"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/inspect_message_methods.py",
+      "bytes": 1016,
+      "sha256": "b64265517175189bb432f8769a63ec6ddbcc545ffd715bde43f4157912d0dddf"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/message_probe.js",
+      "bytes": 3491,
+      "sha256": "89b219508a3da1defd1a00336088555820bcc723f593013d650be32d60530e6a"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/module_probe.js",
+      "bytes": 153,
+      "sha256": "245354119e673e7e5ae936e88c1f6d69102a2281c6c3609a55c4ec9dd36aae57"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/native_queue_sender.js",
+      "bytes": 6981,
+      "sha256": "8144cfbdd462245035a6f4cd513d2fa96829450ed082edda546a0c7d851846ed"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/observe_probe.js",
+      "bytes": 1018,
+      "sha256": "d9906648cec1389ef255f8757463612708a05e44ca3e3def8f76a7d7887c2126"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/README.md",
+      "bytes": 422,
+      "sha256": "53e211b2ec10c493c5e2221d2c8349f62818bfee8b2451f7ffad587ab77d6d56"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/runtime_probe.py",
+      "bytes": 6629,
+      "sha256": "472e80d5ed636da50c99f50f509f2df5f443c0882147774f5b044564fd70063c"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/stability_cycles.py",
+      "bytes": 2528,
+      "sha256": "9a2358ed54a2b5707e7ec5fe8f1df8225e8269094ff48df07e1c6cbebf33c28f"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/static_probe.py",
+      "bytes": 7273,
+      "sha256": "9b950b45a0eaa7cfc22d772ddf92d9a8892a50990bbb5bfd95f7943fcb613101"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/test_fiber_probe.py",
+      "bytes": 5569,
+      "sha256": "a4127168a31785ccb6d2aaf09e00533c7e0b2735218a964532823f2a7a2be1d5"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/test_instruction_probe.py",
+      "bytes": 4824,
+      "sha256": "36480f2fd359c395d27e4fc2bc7544aadcd42cf85a9a965259605667eabe25f8"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/test_native_queue_sender.cjs",
+      "bytes": 6397,
+      "sha256": "86da742cdaccdd85786a6afe57f593d1c0ae4b2d141c7b51198421bf8545db2f"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/test_reply_queue.cjs",
+      "bytes": 3012,
+      "sha256": "fcd3f1b86bbae899a71837fdd42a98422024e962cbdc2e58bcf78ab8bbb7307f"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/trace_completion_contract.py",
+      "bytes": 3044,
+      "sha256": "1472f76fae9351aaef2b0b022bca0fcd4dbd765126d29e795d416bec184775b5"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/trace_crash_frames.py",
+      "bytes": 7594,
+      "sha256": "2d036a58072fae7c7a7553eac7f20283705037d5689b1bfec28f05a8cbe39a84"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/trace_message_copies.py",
+      "bytes": 1741,
+      "sha256": "a7fae282b6555a5cadc0aeee6b70f80dc80e102fe36e18961ba4260c4e4c15fc"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/trace_scheduler_callback.py",
+      "bytes": 2073,
+      "sha256": "46a5bc4d1fb103d445c579c9080d0d4bb0e03126c2dfcd2940fa4498b02e7046"
+    },
+    {
+      "path": "work/weixin-4.1.15.13-hook/trace_text_source.py",
+      "bytes": 1653,
+      "sha256": "858042fecaec64f421c7572a4fa4a29fd9a9154e5ed6a0ea7eeac8542cfa1dc7"
+    }
+  ]
+}

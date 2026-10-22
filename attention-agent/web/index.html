@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="attention-token" content="__ATTENTION_TOKEN__" />
+    <title>Attention · 把注意力留给正在做的事</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="navigation">
+        <a class="brand" href="/">Attention<span>Vincent 的消息助手</span></a>
+        <nav aria-label="主要导航">
+          <button id="inbox-nav" class="nav-button selected">消息与待办</button
+          ><button id="settings-nav" class="nav-button">连接与设置</button>
+        </nav>
+        <div class="local-note">
+          <span class="status-dot"></span
+          ><span id="runtime-location">运行在这台电脑上</span>
+          <p id="runtime-note">关机或休眠时暂停检查，模型通过云端调用。</p>
+          <button id="stop-button" class="small-button">停止助手</button>
+        </div>
+      </aside>
+      <main>
+        <header class="page-header">
+          <div>
+            <p id="page-context">你的注意力，有一个入口。</p>
+            <h1 id="page-title">消息与待办</h1>
+          </div>
+          <div class="actions">
+            <button id="demo-button" class="secondary">看看演示</button
+            ><button id="scan-button" class="primary">现在检查</button>
+          </div>
+        </header>
+        <div id="notice" role="status" aria-live="polite" hidden></div>
+        <div id="demo-note" class="demo-note" hidden>
+          你正在查看虚构演示。它没有读取邮箱、调用模型或写入 Todoist。<button
+            id="leave-demo"
+          >
+            返回真实数据
+          </button>
+        </div>
+        <div id="content"></div>
+      </main>
+    </div>
+  </body>
+</html>

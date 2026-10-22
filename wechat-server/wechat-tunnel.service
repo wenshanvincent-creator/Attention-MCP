@@ -1,0 +1,23 @@
+[Unit]
+Description=Attention WeChat private MCP tunnel
+After=network-online.target wechat-mcp.service
+Requires=wechat-mcp.service
+Wants=network-online.target
+
+[Service]
+User=attention
+Group=attention
+WorkingDirectory=/var/lib/wechat-tunnel
+Environment=XDG_STATE_HOME=/var/lib/wechat-tunnel/state
+Environment=XDG_CONFIG_HOME=/var/lib/wechat-tunnel/config
+LoadCredentialEncrypted=control-plane-api-key:/etc/credstore.encrypted/attention-tunnel-key
+ExecStart=/usr/local/libexec/attention-wechat/run-tunnel.sh
+Restart=on-failure
+RestartSec=5
+MemoryMax=160M
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/wechat-tunnel
+
+[Install]
+WantedBy=multi-user.target
