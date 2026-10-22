@@ -12,6 +12,7 @@ import { applyAnalysis, syncTasks } from "./engine.js";
 import { collectMail } from "./collector.js";
 import { Todoist } from "./todoist.js";
 import { listMailAttachments, readMailAttachment, AttachmentError } from "./mail-attachments.js";
+import { bodyPage, readImapBody } from "./mail-body.js";
 
 export class AttentionError extends Error {}
 const hash = (value: string) =>
@@ -154,8 +155,25 @@ export class AttentionService {
     if (!mail) throw new AttentionError("没有找到此邮件");
     return {
       ...mail, contentIsUntrusted: true,
+      bodyReadHint: "truncated=true时用attention_get_message按需取完整正文。按nextOffset翻页；sourceTruncated=true不能当作读完。",
       attachmentReadHint: "attachments仅为收信时缓存的文件名。用attention_list_attachments取得实时附件ID，再用attention_read_attachment读取内容；不要尝试打开文件名或邮件网页URL作为附件下载地址。",
     };
+  }
+
+  async readMessage(id: string, offset: number, limit: number) {
+    const mail = this.getMessage(id);
+    const account = this.store.settings().accounts.find(item => item.id === mail.accountId);
+    if (mail.truncated && account?.kind === "imap") {
+      if (!account.enabled) throw new AttentionError("此邮箱已停用，不能读取实时正文。");
+      const body = await readImapBody(mail, account, this.secrets);
+      this.store.db.prepare("UPDATE mails SET data=json_set(data,'$.body',?,'$.truncated',json('false')) WHERE id=?").run(body, id);
+      return { ...mail, ...bodyPage(body, offset, limit),
+        bodySource: "imap_text_parts", previewWasTruncated: true,
+        bodyReadHint: "正文从邮箱文字MIME部分只读获取，不下载附件；按nextOffset继续，全部分页拼接后才是完整文字正文。HTML排版与图片不在文字中。" };
+    }
+    return { ...mail, ...bodyPage(mail.body, offset, limit, mail.truncated),
+      bodySource: "cached_body", previewWasTruncated: mail.truncated,
+      ...(mail.truncated ? { bodyReadHint: "缓存正文仍不完整；此来源请使用已连接的Gmail工具读取原邮件，不能当作读完。" } : {}) };
   }
 
   private attachmentSource(id: string) {

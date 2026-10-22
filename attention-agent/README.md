@@ -50,7 +50,9 @@ Gmail 使用 `gmail.readonly`。个人 OAuth 应用处于 Testing 状态时，�
 
 学校和 yeah.net 只读取收件箱；Gmail 读取接收邮件，排除已发、草稿、垃圾邮件和回收站。首次默认回看 14 天；IMAP 后续按 UID 补读，Gmail 使用分页及时间重叠补读。过滤到其他 IMAP 文件夹的邮件尚未覆盖。
 
-IMAP 收信预览每封最多取 256 KiB，正文最多保留 8000 个字符；大邮件和正文不完整仍会保留疑点。需要读附件时，先用 `attention_list_attachments` 获取实时 MIME 目录，再用 `attention_read_attachment` 按 `attachmentId` 读取，目录不受预览上限影响。文本 PDF、DOCX、文本/CSV/ICS 支持文字分页；PNG/JPEG/GIF/WebP 返回实际图像内容。单附件上限 20MiB，图片上限 5MiB；扫描 PDF 不自动 OCR，旧版 Word、压缩包等格式会明确报不支持。PDF/DOCX 在独立解析进程中运行，限制堆内存与时间；同一进程一次只读取一个附件，文字翻页复用最近两份结果。
+IMAP 初次收信仍使用 256 KiB 原文 / 8000 字正文预览。`attention_get_message` 遇到截断的已启用 IMAP 邮件，会按需只读获取完整文字 MIME 部分，不下载附件；成功后保存完整正文并清除该邮件的缓存截断标记，保留分类和待办。默认每页 16000 字，按 `nextOffset` 继续，各页 `sha256` 一致；`sourceTruncated` 表示来源是否仍不完整，`bodyComplete` 表示当前响应是否含整篇正文。单次文字部分上限 2MiB，超限或失败明确报错；HTML图片和排版不属于文字正文，Gmail截断仍通过Gmail连接处理。此功能按需读取，不代表全部历史正文已回填。
+
+附件先用 `attention_list_attachments` 获取实时 MIME 目录，再用 `attention_read_attachment` 按 `attachmentId` 读取，目录不受预览上限影响。文本 PDF、DOCX、文本/CSV/ICS 支持文字分页；PNG/JPEG/GIF/WebP 返回实际图像内容。单附件上限 20MiB，图片上限 5MiB；扫描 PDF 不自动 OCR，旧版 Word、压缩包等格式会明确报不支持。PDF/DOCX 在独立解析进程中运行，限制堆内存与时间；同一进程一次只读取一个附件，文字翻页复用最近两份结果。
 
 相同 Message-ID 的通知跨邮箱合并。不同邮件中的同一义务由模型提出已有任务关联；同名但关联不明确的任务需要人确认，不能保证所有语义重复自动识别。模型仍可能遗漏或误判，开始使用时应抽查真实邮件。
 

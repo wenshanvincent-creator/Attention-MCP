@@ -51,9 +51,9 @@ export function attachmentUid(mail: Mail, account: Account, validity: string): n
   return Number(suffix);
 }
 
-async function inMailbox<T>(
+export async function inMailbox<T>(
   mail: Mail, account: Account, secrets: Secrets,
-  work: (client: ImapFlow, uid: number, parts: MailAttachment[]) => Promise<T>,
+  work: (client: ImapFlow, uid: number, parts: MailAttachment[], structure: MessageStructureObject) => Promise<T>,
 ): Promise<T> {
   const client = createImapClient(account, secrets);
   try {
@@ -64,10 +64,10 @@ async function inMailbox<T>(
       const uid = attachmentUid(mail, account, String(client.mailbox.uidValidity));
       const item = await client.fetchOne(uid, { bodyStructure: true, envelope: true }, { uid: true });
       if (!item || !item.bodyStructure)
-        throw new AttachmentError("原邮件已不在收件箱，无法读取附件；缓存中的附件名不代表文件仍可下载。");
+        throw new AttachmentError("原邮件已不在收件箱，无法读取原始内容；缓存不代表邮件仍可下载。");
       if (item.envelope?.messageId && item.envelope.messageId !== mail.messageId)
         throw new AttachmentError("原始邮件身份不匹配，已停止读取附件");
-      return await work(client, uid, attachmentParts(item.bodyStructure));
+      return await work(client, uid, attachmentParts(item.bodyStructure), item.bodyStructure);
     } finally { lock.release(); }
   } finally { await client.logout().catch(() => client.close()); }
 }

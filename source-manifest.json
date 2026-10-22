@@ -53,6 +53,11 @@
       "sha256": "65e33f0e64f798bf36c76058869657db6af0d069ec4d682a6c0aeeefc301b243"
     },
     {
+      "path": "attention-agent/deploy/BODY-FULL-20261022.md",
+      "bytes": 2850,
+      "sha256": "336b3cc809e3caea6b59e95a9a337a2f133386e2838ae8f50cc70da44c74f1b4"
+    },
+    {
       "path": "attention-agent/deploy/bootstrap.sh",
       "bytes": 1774,
       "sha256": "db3cd1bef5a6a7ece6b503fad624832164e60bdd491c53a3b401b05e25fcf41c"
@@ -74,8 +79,8 @@
     },
     {
       "path": "attention-agent/DOT-MCP.md",
-      "bytes": 6826,
-      "sha256": "db41d43714632a2ef32f0bc625039b8828e61645f1d7664a33efc4d3b4f54199"
+      "bytes": 7223,
+      "sha256": "a0b0fbe1ea01b0d6328b241eaa5c33662d3bca63e46bfb4f703765e2da3b3c4e"
     },
     {
       "path": "attention-agent/mcp.local.example.json",
@@ -94,8 +99,8 @@
     },
     {
       "path": "attention-agent/README.md",
-      "bytes": 7828,
-      "sha256": "a740b4e9eb00bbcf420dd3553f84376e7d53f69980d8a3da53b3d6b20f641c01"
+      "bytes": 8369,
+      "sha256": "b234f464b31ef2f5627e65af86b0fd3de276b0364acc0df5993dc4c64122540a"
     },
     {
       "path": "attention-agent/src/attachment-content.ts",
@@ -114,8 +119,8 @@
     },
     {
       "path": "attention-agent/src/attention-service.ts",
-      "bytes": 10927,
-      "sha256": "002e436d52d30a6a30f109d3eaf70fd8fbf824e93d065aa9fbc97661681454a2"
+      "bytes": 12338,
+      "sha256": "e16887e71db7be6b57c0ff817df644c64a28a5c45b6d5eea652704dc53f06587"
     },
     {
       "path": "attention-agent/src/classifier.ts",
@@ -159,8 +164,13 @@
     },
     {
       "path": "attention-agent/src/mail-attachments.ts",
-      "bytes": 7167,
-      "sha256": "ac6c621b58a2429c1a881211d81498540a0229af034760fc9491109edfd42ebe"
+      "bytes": 7220,
+      "sha256": "c53fa6e60ef6b705f21f2e13d3b57eb0da8554df7ddb97e921da780545214435"
+    },
+    {
+      "path": "attention-agent/src/mail-body.ts",
+      "bytes": 3819,
+      "sha256": "cbca4e572a27cf439a6051f2be8ecb4b8cdaec7015d3916046c35944c7c93314"
     },
     {
       "path": "attention-agent/src/mail.ts",
@@ -174,8 +184,8 @@
     },
     {
       "path": "attention-agent/src/mcp.ts",
-      "bytes": 11797,
-      "sha256": "8456fe7e951cdfbccc90fb44762db2ebe21e69eb523fb55cb69cbee8a857815d"
+      "bytes": 12228,
+      "sha256": "4dcbd5120f4fd7d5f4d8e6a0b2a38ed81a2ee9c93c863fbb46bbbdc980957ddc"
     },
     {
       "path": "attention-agent/src/secrets.ts",
@@ -211,6 +221,11 @@
       "path": "attention-agent/tests/engine.test.ts",
       "bytes": 8883,
       "sha256": "50839afb8365aabc98f07ab6827b060a57a5fc15ac0b3adb5d02e434d48eeeb8"
+    },
+    {
+      "path": "attention-agent/tests/full-body.test.ts",
+      "bytes": 2116,
+      "sha256": "e5696477ff6b9661c65c2dd84a0beb2229577cc98a39cc7d95d5163d8aac254f"
     },
     {
       "path": "attention-agent/tests/mail-attachments.test.ts",
@@ -259,8 +274,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2796,
-      "sha256": "3dfd1b43468a6b16f6dac5d3861471d45e3f4e2bdb311f91a8225ee1c99e4341"
+      "bytes": 3150,
+      "sha256": "c7bd1af730c423c22a7703ad5f3ec4d60d87c2349aac5c43aabd17093365ba50"
     },
     {
       "path": "wechat-hook-mcp/README.md",

@@ -64,7 +64,7 @@ tunnel-client run --profile attention-dot
 | `attention_status`                | 账号、授权是否就绪、最后成功检查、积压与待处理数量 |
 | `attention_collect_mail`          | 只收取指定的已启用邮箱，不调用模型、不写 Todoist   |
 | `attention_list_messages`         | 分页读取邮件元数据，默认只列未整理邮件             |
-| `attention_get_message`           | 读取一封已保存邮件的正文和来源                     |
+| `attention_get_message`           | 读取正文；IMAP截断预览按需补全，按nextOffset分页       |
 | `attention_record_triage`         | 保存 Attention 邮件的分类、摘要、任务及证据        |
 | `attention_upsert_task`           | 从 Dot 已读取的 Gmail 等来源创建或更新任务         |
 | `attention_list_tasks`            | 查看本机任务、Todoist ID、状态、疑点和错误         |
@@ -72,5 +72,7 @@ tunnel-client run --profile attention-dot
 | `attention_sync_todoist`          | 显式同步已允许的明确任务，读取完成状态             |
 
 同一义务复用 `sourceKey`，重复调用不会重复建任务。含附件、正文不全、证据缺失、日期含糊或低置信度的任务会留在“需要确认”。任务保存和外部同步分开，只有同步成功才会有 Todoist ID；同步失败使用原持久化请求重试。已完成、已忽略或在 Todoist 删除的任务不自动复活。
+
+正文读取：`attention_get_message({id,offset:0,limit:16000})`。收到 `nextOffset` 后继续取页，不能把第一页当全文；`sourceTruncated=true` 仍不可称完整。IMAP完整正文读取成功会更新该邮件正文缓存，后续逐字证据可引用原8000字之外的内容；分类、处理标记和待办不因此改变。按需补全不等于全部历史已回填。
 
 首次接入先用一封不敏感通知确认读取、整理和真实 Todoist 写入。当前协议测试使用虚构数据，不能证明真实账号授权、Dot 端连接或 Todoist 实际写入成功。ManageBac、微信和抖音仍未接入。
